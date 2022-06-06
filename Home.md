@@ -1,1 +1,2 @@
-### Welcome to the WikiPages wiki!
+### Welcome to the Wiki Pages wiki!
+
